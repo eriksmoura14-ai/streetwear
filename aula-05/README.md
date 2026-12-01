@@ -12,13 +12,13 @@
 | Página divulgada | Guia de Tamanhos da NOIR STREET |
 | Paleta | Preto #090909 na base, branco quente #F5F1EF nos textos e vinho #751321 nos botões |
 | Tipografia | Georgia nos títulos e Outfit no texto corrido e nos botões |
-| Imagens e consistência | Fotos editoriais da loja. A mesma imagem abre o banner e a landing page. As peças informativas mantêm as cores, as fontes e o botão vinho, com texto claro. |
+| Imagens e consistência | O banner usa a arte do e-book em preto e vermelho. A landing page e o PDF usam as fotos editoriais da loja, mantendo os tons escuros, o texto claro e os destaques em vermelho e vinho. |
 
 ### Etapa 2 — Banner e esboço da landing page
 
 [Banner da campanha](https://eriksmoura14-ai.github.io/streetwear/aula-05/) · [Landing page](https://eriksmoura14-ai.github.io/streetwear/aula-05/landing.html)
 
-O banner traz o título **Seu estilo. Seu tamanho.**, um subtítulo explicando o conteúdo do guia, a foto editorial da camiseta vermelha e o botão **Conhecer o guia**, que leva à landing page.
+O banner traz o título **E-book NOIR STREET**, a frase **Seu estilo. Sua atitude. Sua identidade.** e a chamada **Explore o e-book**. A arte inteira leva à seção de download da landing page.
 
 | Bloco | Conteúdo planejado e aplicado |
 | --- | --- |
@@ -38,7 +38,7 @@ O banner traz o título **Seu estilo. Seu tamanho.**, um subtítulo explicando o
 
 | Página | Conteúdo | Recurso visual |
 | --- | --- | --- |
-| 1 | Capa e apresentação | Foto editorial do banner |
+| 1 | Capa e apresentação | Foto editorial da NOIR STREET |
 | 2 | 1. Compare com uma peça que você já usa | Diagrama indicando os pontos de medição numa calça cargo |
 | 3 | 2. Entenda o caimento oversized | Fotos ilustrativas com legendas sobre corte e folga |
 | 4 | 3. Confira os tamanhos do catálogo | Quadro com PP–GG para roupas, 36–42 para tênis e tamanho único para bandanas |
@@ -46,9 +46,9 @@ O banner traz o título **Seu estilo. Seu tamanho.**, um subtítulo explicando o
 
 ### Etapa 4 — Respostas individuais
 
-1. Hierarquia visual é a ordem em que os elementos chamam a atenção. Usei um título grande, um subtítulo curto e um botão vinho. Assim, o visitante vê primeiro a mensagem, entende o assunto e encontra onde clicar.
-2. Quando o banner e a página usam as mesmas cores, fontes e fotos, a pessoa reconhece a marca e percebe que chegou ao lugar prometido no anúncio.
-3. Uma página comum do portal tem um menu com vários caminhos. A landing page recebe quem clicou no banner e guia o visitante para uma ação principal. Aqui, a ação é abrir o Guia de Tamanhos.
+1. Hierarquia visual é a ordem em que os elementos chamam a atenção. Usei um título grande em vermelho e branco, uma frase curta e uma chamada com contorno vermelho. Assim, o visitante vê primeiro a mensagem, entende o assunto e encontra onde clicar.
+2. Os tons escuros e os destaques em vermelho e vinho ajudam a ligar o banner à landing page e a reconhecer a marca.
+3. Uma página comum do portal tem um menu com vários caminhos. A landing page recebe quem clicou no banner e guia o visitante para uma ação principal. Aqui, a ação é baixar o e-book.
 4. Textos curtos deixam a leitura mais rápida. Um diagrama mostra onde colocar a fita métrica, um quadro facilita consultar a numeração e um checklist ajuda a lembrar o que conferir antes do pedido.
 
 ## Parte 2 — WordPress.com
