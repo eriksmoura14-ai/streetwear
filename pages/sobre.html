@@ -8,7 +8,7 @@
     <link rel="canonical" href="https://eriksmoura14-ai.github.io/streetwear/pages/sobre.html">
     <link rel="stylesheet" href="guias.css">
 </head>
-<body>
+<body class="guide-page">
     <header>
         <a class="brand" href="../">NOIR<span>.</span></a>
         <nav aria-label="Menu principal">
@@ -21,11 +21,50 @@
             <a href="sobre.html" aria-current="page">Sobre a loja</a>
         </nav>
     </header>
-    <main>
-        <h1>Sobre a loja</h1>
-        <section><h2>O que tem na vitrine</h2><p>A coleção reúne blusas oversized, calças urbanas, acessórios e tênis. As imagens da vitrine são ilustrativas.</p></section>
-        <section><h2>Dúvidas sobre as peças</h2><p>Use o contato da loja para confirmar medidas, disponibilidade e condições de entrega.</p></section>
-        <p>Visite a <a href="../#produtos">coleção da NOIR STREET</a> ou veja <a href="como-pedir.html">como funciona o pedido</a>.</p>
+    <main class="guide-layout">
+        <div class="guide-hero brand-hero">
+            <div class="guide-copy">
+                <h1>Sobre a NOIR STREET</h1>
+                <p>Uma vitrine de streetwear feminino com blusas oversized, calças urbanas, acessórios e tênis.</p>
+                <a class="guide-button" href="../#produtos">Explorar a coleção</a>
+            </div>
+            <img src="../img/editorial-streetwear-camiseta-vermelha.webp" width="1000" height="1500"
+                alt="Editorial urbano com camiseta vermelha, jaqueta preta e óculos coloridos">
+        </div>
+
+        <section class="guide-section" aria-labelledby="vitrine">
+            <h2 id="vitrine">O que tem na vitrine</h2>
+            <div class="brand-gallery">
+                <figure>
+                    <img src="../img/calca-larga-preta-com-bolsos.webp" width="615" height="820" loading="lazy"
+                        alt="Calça preta de corte amplo com bolsos laterais, combinada com tênis branco">
+                    <figcaption>
+                        <strong>Calças urbanas</strong>
+                        <span>Cargos e modelagens amplas para montar o look.</span>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="../img/tenis-vermelho-fundo-vermelho.webp" width="700" height="467" loading="lazy"
+                        alt="Tênis esportivo vermelho com sola branca sobre fundo vermelho">
+                    <figcaption>
+                        <strong>Tênis</strong>
+                        <span>Confira a numeração de cada modelo na coleção.</span>
+                    </figcaption>
+                </figure>
+            </div>
+            <p class="brand-note">Fotos ilustrativas da vitrine.</p>
+        </section>
+
+        <aside class="guide-help" aria-labelledby="atendimento">
+            <div>
+                <h2 id="atendimento">Quer saber mais sobre uma peça?</h2>
+                <p>Fale com a loja para confirmar medidas, disponibilidade e condições de entrega.</p>
+            </div>
+            <div class="brand-links">
+                <a class="guide-button" href="../#contato">Falar com a loja</a>
+                <a href="como-pedir.html">Ver como pedir</a>
+            </div>
+        </aside>
     </main>
     <footer>
         <nav aria-label="Menu do rodapé">

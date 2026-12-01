@@ -55,3 +55,47 @@ footer p { margin: .65rem 0 0; color: #c5afb6; font-size: .875rem; }
 @media (max-width: 520px) {
     .measure-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Editorial da loja e exemplo de pedido */
+.brand-hero img { object-position: center 22%; }
+.brand-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.brand-gallery figure { margin: 0; background: #1b1115; border: 1px solid #4c3038; }
+.brand-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.brand-gallery figcaption { display: grid; gap: .18rem; padding: .9rem clamp(.95rem, 3vw, 1.6rem) 1.05rem; }
+.brand-gallery strong { font-size: 1.18rem; }
+.brand-gallery span, .brand-note { color: #e2cfd3; }
+.brand-note { font-size: .86rem; margin-top: .65rem; }
+.brand-links { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.2rem; }
+
+.order-preview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1rem, 4vw, 3rem);
+    padding: clamp(1.15rem, 4vw, 2.8rem);
+    background: #f5f1ef;
+    color: #1c1416;
+}
+.order-preview h2 { font-size: clamp(1.75rem, 4vw, 3rem); font-weight: 400; line-height: 1.12; margin: 0 0 .65rem; }
+.order-preview p { max-width: 40ch; margin: 0; }
+.order-receipt {
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    align-items: center;
+    gap: .75rem;
+    margin: 0;
+    padding: 1rem;
+    background: #fffdfb;
+    border: 1px solid #ded0cc;
+    border-top: 3px solid #751321;
+}
+.order-receipt figcaption, .receipt-total { grid-column: 1 / -1; }
+.order-receipt figcaption { color: #751321; font-size: .85rem; font-weight: 700; }
+.order-receipt img { width: 76px; height: 76px; object-fit: cover; }
+.receipt-item { display: grid; }
+.receipt-item span { color: #5e4c50; font-size: .88rem; }
+.receipt-total { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem .85rem; border-top: 1px solid #ded0cc; padding-top: .65rem; }
+
+@media (max-width: 640px) {
+    .brand-gallery, .order-preview { grid-template-columns: minmax(0, 1fr); }
+}
