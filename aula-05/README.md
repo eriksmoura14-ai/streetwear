@@ -25,14 +25,16 @@ O banner traz o título **Seu estilo. Seu tamanho.**, um subtítulo explicando o
 | Cabeçalho e menu enxuto | Marca NOIR STREET com link para a loja e um único item no menu, **O que o guia cobre**. |
 | Hero | **Escolha o tamanho do seu look**. O subtítulo orienta a usar uma peça que já veste bem como referência. A foto da campanha acompanha o botão **Abrir guia de tamanhos**. |
 | Benefícios e multimídia | Escala PP a GG para blusas e calças, numeração dos tênis e tamanho das bandanas, e orientação para comparar o caimento. A foto comentada de uma calça cargo ilustra a comparação. |
-| Chamada final | **Confira antes de pedir**. O botão abre o guia que já existe na loja. |
+| Chamada final | **Como escolher seu tamanho no streetwear**. O botão baixa o e-book em PDF. |
 
-### Etapa 3 — Proposta de e-book curto
+### Etapa 3 — E-book curto
 
 **Título** — Como escolher seu tamanho no streetwear  
 **Público-alvo** — Pessoas que vão comprar roupas ou tênis da NOIR STREET pela internet.  
 **Objetivo** — Ajudar o leitor a comparar medidas e confirmar o tamanho antes de pedir.  
 **Formato** — Cinco páginas com a identidade da campanha.
+
+[Baixar e-book (PDF)](https://eriksmoura14-ai.github.io/streetwear/aula-05/como-escolher-seu-tamanho-no-streetwear.pdf)
 
 | Página | Conteúdo | Recurso visual |
 | --- | --- | --- |
