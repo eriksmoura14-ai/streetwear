@@ -205,3 +205,9 @@ Os desenvolvedores podem interpretar os requisitos de maneiras diferentes, produ
 ### 4. Explique como vincular o código do requisito na mensagem de git commit ajuda na organização e manutenção de um projeto em equipe.
 
 Vincular o código do requisito ao commit permite identificar qual funcionalidade ou melhoria foi implementada naquela alteração. Isso facilita acompanhar o desenvolvimento, revisar o código, encontrar alterações antigas e compreender o histórico do projeto em equipe.
+
+---
+
+## Atividade prática — Aula 05
+
+[Relatório das duas partes](aula-05/README.md) · [Banner da campanha](https://eriksmoura14-ai.github.io/streetwear/aula-05/) · [Landing page](https://eriksmoura14-ai.github.io/streetwear/aula-05/landing.html) · [Importação para WordPress](aula-05/noir-street-wordpress.xml)
