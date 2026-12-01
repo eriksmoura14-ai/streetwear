@@ -202,20 +202,6 @@
             padding: 90px 7%;
         }
 
-        .section-title {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .section-title h2 {
-            font-size: 48px;
-            margin: 12px 0;
-        }
-
-        .section-title p {
-            color: var(--cinza);
-        }
-
         .filters {
             display: flex;
             justify-content: center;
@@ -594,13 +580,10 @@
                 grid-template-columns: 1fr;
             }
 
-            .section-title h2 {
-                font-size: 38px;
-            }
-
         }
 
     </style>
+    <link rel="stylesheet" href="vitrine.css">
 
 </head>
 
@@ -681,39 +664,26 @@
 
     <section class="products" id="produtos">
 
-        <div class="section-title">
-
-            <span class="tag">NOIR STREET COLLECTION</span>
-
-            <h2>THE STREET EDIT</h2>
-
-            <p>Fotos ilustrativas. Consulte o <a href="pages/guia-de-tamanhos.html">guia de tamanhos</a> antes de escolher e veja <a href="pages/como-pedir.html">como fazer o pedido</a>.</p>
-
+        <div class="collection-intro">
+            <div class="collection-copy">
+                <h2>The Street Edit</h2>
+                <p>Blusas oversized, calças cargo, bandanas e tênis. Explore a coleção e escolha seu tamanho antes de adicionar ao carrinho.</p>
+                <a href="pages/guia-de-tamanhos.html">Consultar guia de tamanhos ↗</a>
+            </div>
+            <img src="img/calca-cargo-preta-com-detalhes-vermelhos.webp" width="700" height="700" loading="lazy" decoding="async" alt="Calça cargo preta com detalhes vermelhos e bolsos laterais">
         </div>
 
-        <div class="filters">
-
-            <button class="active" onclick="filterProducts('todos', this)">
-                Todos
-            </button>
-
-            <button onclick="filterProducts('blusa', this)">
-                Blusas
-            </button>
-
-            <button onclick="filterProducts('calca', this)">
-                Calças
-            </button>
-
-            <button onclick="filterProducts('bandana', this)">
-                Bandanas
-            </button>
-
-            <button onclick="filterProducts('tenis', this)">
-                Tênis
-            </button>
-
+        <div class="collection-controls">
+            <div class="filters" role="group" aria-label="Filtrar por categoria">
+                <button type="button" class="active" aria-pressed="true" onclick="filterProducts('todos', this)">Todos</button>
+                <button type="button" aria-pressed="false" onclick="filterProducts('blusa', this)">Blusas</button>
+                <button type="button" aria-pressed="false" onclick="filterProducts('calca', this)">Calças</button>
+                <button type="button" aria-pressed="false" onclick="filterProducts('bandana', this)">Bandanas</button>
+                <button type="button" aria-pressed="false" onclick="filterProducts('tenis', this)">Tênis</button>
+            </div>
+            <p id="productCount" role="status"></p>
         </div>
+        <p class="catalog-note">Fotos ilustrativas.</p>
 
         <div class="product-grid" id="productGrid"></div>
 
@@ -739,9 +709,10 @@
 
     <section class="payment" id="pagamento">
 
-        <span class="tag">COMPRA SEGURA</span>
-
-        <h2>FORMAS DE PAGAMENTO</h2>
+        <div class="payment-heading">
+            <h2>Formas de pagamento</h2>
+            <p>Envie seu carrinho pelo WhatsApp para confirmar o valor final e combinar como pagar.</p>
+        </div>
 
         <div class="payment-grid">
 
@@ -756,9 +727,9 @@
 
                 </svg>
 
-                <strong>PIX</strong>
+                <strong>Pix</strong>
 
-                <p>Pagamento rápido e prático.</p>
+                <p>Peça os dados para pagamento na conversa do pedido.</p>
 
             </div>
 
@@ -776,7 +747,7 @@
 
                 <strong>Cartão de crédito</strong>
 
-                <p>Consulte as condições de parcelamento.</p>
+                <p>Confirme as condições de parcelamento na hora do pedido.</p>
 
             </div>
 
@@ -794,82 +765,48 @@
 
                 <strong>Cartão de débito</strong>
 
-                <p>Pagamento por cartão de débito.</p>
+                <p>Combine como pagar no débito ao confirmar o pedido.</p>
 
             </div>
 
         </div>
 
+        <a class="payment-next" href="pages/como-pedir.html">Ver como fazer um pedido ↗</a>
     </section>
 
     <!-- CONTATO -->
 
     <section class="contact" id="contato">
 
-        <span class="tag">FALE CONOSCO</span>
-
-        <h2>LET'S TALK.</h2>
-
-        <p>
-            Ficou com alguma dúvida sobre nossos produtos?<br>
-            Entre em contato com nossa equipe.
-        </p>
-
-        <div class="contact-links">
-
-            <!-- WHATSAPP CORRIGIDO -->
-
-            <a href="https://wa.me/5534999789011"
-            target="_blank" rel="noopener noreferrer">
-
-                <svg class="icon" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-
-                    <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/>
-                    <path d="M8.5 8.5c.5 2.8 2.2 4.5 5 5l1.2-1.2 2 1c-.2 1.3-1.2 2-2.5 2-3.8-.5-6.5-3.2-7-7 .1-1.3.8-2.3 2-2.5l1 2-1.7.7Z"/>
-
-                </svg>
-
-                WHATSAPP
-
-            </a>
-
-            <a href="https://instagram.com/"
-            target="_blank" rel="noopener noreferrer">
-
-                <svg class="icon" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-
-                    <rect x="3" y="3" width="18" height="18" rx="5"/>
-                    <circle cx="12" cy="12" r="4"/>
-                    <path d="M17.5 6.5h.01"/>
-
-                </svg>
-
-                INSTAGRAM
-
-            </a>
-
-            <a href="mailto:contato@noirstreet.com">
-
-                <svg class="icon" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-
-                    <rect x="3" y="5" width="18" height="14" rx="2"/>
-                    <path d="m4 7 8 6 8-6"/>
-
-                </svg>
-
-                E-MAIL
-
-            </a>
-
+        <div class="contact-editorial">
+            <img class="contact-photo" src="img/editorial-streetwear-camiseta-vermelha.webp" width="1000" height="1500"
+                loading="lazy" decoding="async" alt="Editorial urbano com camiseta vermelha, jaqueta preta e óculos coloridos">
+            <div class="contact-content">
+                <h2>Fale com a NOIR</h2>
+                <p>Precisa confirmar o caimento, a disponibilidade de uma peça ou a entrega do pedido?</p>
+                <div class="contact-links">
+                    <a href="https://wa.me/5534999789011" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/>
+                            <path d="M8.5 8.5c.5 2.8 2.2 4.5 5 5l1.2-1.2 2 1c-.2 1.3-1.2 2-2.5 2-3.8-.5-6.5-3.2-7-7 .1-1.3.8-2.3 2-2.5l1 2-1.7.7Z"/>
+                        </svg>
+                        Chamar no WhatsApp
+                    </a>
+                    <a href="mailto:contato@noirstreet.com">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m4 7 8 6 8-6"/>
+                        </svg>
+                        Enviar e-mail
+                    </a>
+                </div>
+                <div class="contact-help">
+                    <a href="pages/guia-de-tamanhos.html">Guia de tamanhos ↗</a>
+                    <a href="pages/como-pedir.html">Como pedir ↗</a>
+                </div>
+            </div>
         </div>
 
     </section>
@@ -1061,6 +998,13 @@
 
         ];
 
+        const categoryLabels = {
+            blusa: "Blusa",
+            calca: "Calça",
+            bandana: "Bandana",
+            tenis: "Tênis"
+        };
+
         let cart = [];
 
         /* FORMATAÇÃO DO DINHEIRO */
@@ -1078,6 +1022,9 @@
 
         function renderProducts(list = products) {
 
+            document.getElementById("productCount").textContent =
+                list.length === 1 ? "1 peça" : `${list.length} peças`;
+
             document.getElementById("productGrid").innerHTML =
 
                 list.map(p => `
@@ -1094,7 +1041,7 @@
 
                         <div class="product-info">
 
-                            <span class="category">${p.category}</span>
+                            <span class="category">${categoryLabels[p.category]}</span>
 
                             <h3>${p.name}</h3>
 
@@ -1139,7 +1086,7 @@
 
                                 </svg>
 
-                                ADICIONAR AO CARRINHO
+                                Adicionar ao carrinho
 
                             </button>
 
@@ -1156,10 +1103,9 @@
         function filterProducts(category, button) {
 
             document.querySelectorAll(".filters button").forEach(b => {
-                b.classList.remove("active");
+                b.classList.toggle("active", b === button);
+                b.setAttribute("aria-pressed", String(b === button));
             });
-
-            button.classList.add("active");
 
             renderProducts(
                 category === "todos"

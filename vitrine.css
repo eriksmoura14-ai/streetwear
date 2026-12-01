@@ -1,0 +1,114 @@
+/* Coleção, pagamento e atendimento */
+:is(.products, .payment, .contact) { padding-inline: max(5%, calc((100% - 1320px) / 2)); }
+:is(.products, .payment, .contact) :is(a, button, select):focus-visible {
+    outline: 2px solid #f494a2;
+    outline-offset: 4px;
+}
+
+.collection-intro {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    background: #f5f1ef;
+    color: #171113;
+    overflow: hidden;
+}
+
+.collection-copy { align-self: center; padding: clamp(1.6rem, 6vw, 5.5rem); }
+.collection-copy h2, .payment-heading h2, .contact-content h2 {
+    font-size: clamp(2.55rem, 6vw, 5.65rem);
+    line-height: .98;
+}
+.collection-copy p { margin: 1.15rem 0 1.5rem; max-width: 36ch; }
+.collection-copy a { color: #751321; text-decoration: underline; text-underline-offset: .25em; font-weight: 700; }
+.collection-intro img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    max-height: 475px;
+    object-fit: cover;
+    object-position: center 60%;
+    display: block;
+}
+
+.collection-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .8rem 1.5rem;
+    margin-top: 2rem;
+    padding-block: .9rem;
+    border-block: 1px solid #4c393d;
+}
+.collection-controls .filters { margin: 0; gap: .5rem; justify-content: flex-start; }
+.collection-controls button { border-radius: 99px; padding: .6rem 1.05rem; }
+.collection-controls #productCount { color: #f1b8c0; }
+.catalog-note { color: #bfb0b3; margin: 1rem 0; font-size: .85rem; }
+.products .product { border: 1px solid #34292c; display: flex; flex-direction: column; }
+.products .product-info { display: flex; flex: 1; flex-direction: column; }
+.products .price { margin-top: auto; }
+.products .category { color: #f0919f; letter-spacing: .09em; }
+.products .add { font-size: .82rem; min-height: 44px; }
+.products .add:hover { background: #751321; }
+
+.payment { background: #f5f1ef; color: #1c1416; text-align: left; }
+.payment-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.payment .payment-heading h2 { margin: 0; font-size: clamp(2.5rem, 5vw, 4.8rem); }
+.payment-heading p { max-width: 30ch; color: #5e4c50; }
+.payment .payment-card {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    justify-items: start;
+    background: #ebe2df;
+    padding: clamp(1.2rem, 3vw, 2rem);
+}
+.payment .payment-icon {
+    margin: 0 0 1rem;
+    box-sizing: content-box;
+    padding: .7rem;
+    width: 29px;
+    height: 29px;
+    color: #751321;
+    background: #f5f1ef;
+    border-radius: 50%;
+}
+.payment .payment-card p { color: #53474a; }
+.payment-next { display: inline-block; margin-top: 1.5rem; color: #751321; font-weight: 700; text-decoration: underline; }
+
+.contact { background: #12090c; text-align: left; }
+.contact-editorial {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    background: #1b1115;
+    border: 1px solid #4c3038;
+}
+.contact-photo { width: 100%; height: 100%; object-fit: cover; object-position: center 29%; max-height: 570px; display: block; }
+.contact-content { align-self: center; padding: clamp(1.25rem, 5vw, 4rem); }
+.contact .contact-content h2 { margin: 0 0 1rem; font-size: clamp(2.6rem, 5vw, 5.4rem); }
+.contact-content p { max-width: 37ch; line-height: 1.55; }
+.contact .contact-links { justify-content: flex-start; gap: .65rem; }
+.contact .contact-links a { min-height: 44px; padding: .75rem .95rem; font-weight: 700; text-decoration: none; }
+.contact .contact-links a[href^="mailto:"] { background: transparent; outline: 1px solid #83616b; outline-offset: -1px; }
+.contact .contact-links a[href^="mailto:"]:focus-visible { outline: 2px solid #f494a2; outline-offset: 3px; }
+.contact-help { display: flex; flex-wrap: wrap; gap: .75rem 1.3rem; border-top: 1px solid #5e3e47; padding-top: 1rem; margin-top: 1.4rem; }
+.contact-help a { text-decoration: underline; text-underline-offset: .2em; }
+
+@media (max-width: 700px) {
+    .collection-intro, .contact-editorial { grid-template-columns: minmax(0, 1fr); }
+    .collection-intro img, .contact-photo { height: auto; min-height: 0; aspect-ratio: 16 / 10; }
+    .contact-photo { object-position: center 22%; }
+    .payment .payment-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 420px) {
+    .products .add { padding: 10px 5px; }
+    .products .add .icon { display: none; }
+    .products .product-info { padding: .65rem; }
+}

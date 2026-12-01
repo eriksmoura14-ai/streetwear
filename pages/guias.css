@@ -16,3 +16,41 @@ h2 { font-size: 1.45rem; margin: 1.5rem 0 .5rem; }
 p { margin: .45rem 0 1rem; }
 footer { border-top: 1px solid #332329; border-bottom: 0; }
 footer p { margin: .65rem 0 0; color: #c5afb6; font-size: .875rem; }
+
+/* Guia de tamanhos e roteiro de compra */
+.guide-page .guide-layout { width: min(90%, 72rem); max-width: none; padding: clamp(2rem, 5vw, 4.5rem) 0; }
+.guide-hero { display: grid; grid-template-columns: 1.15fr 1fr; background: #f5f1ef; color: #1c1416; }
+.guide-copy { align-self: center; padding: clamp(1.4rem, 5vw, 4rem); }
+.guide-copy h1 { color: inherit; font-size: clamp(2.65rem, 6.5vw, 5.25rem); line-height: .98; margin-bottom: 1rem; font-weight: 400; }
+.guide-copy p { max-width: 35ch; margin-bottom: 1.5rem; }
+.guide-hero img { width: 100%; height: 100%; min-height: 300px; max-height: 416px; object-fit: cover; object-position: center 53%; display: block; }
+.guide-page .guide-button { display: inline-block; padding: .7rem 1.05rem; min-height: 44px; color: #fff; background: #751321; text-decoration: none; font-weight: 700; }
+.guide-page .guide-button:hover { background: #922638; }
+.guide-section { margin-top: clamp(2rem, 5vw, 4rem); }
+.guide-section > h2, .guide-help h2 { font-size: clamp(1.75rem, 4vw, 3rem); font-weight: 400; line-height: 1.12; margin: 0 0 1rem; }
+.size-table { width: 100%; border-collapse: collapse; font-size: clamp(.88rem, 2.4vw, 1rem); text-align: left; }
+.size-table :is(th, td) { padding: .8rem clamp(.55rem, 2.5vw, 1.4rem); border-bottom: 1px solid #4c3038; }
+.size-table thead { background: #751321; }
+.size-table tbody { background: #1b1115; }
+.size-table tbody tr:nth-child(even) { background: #25191e; }
+.size-chip { display: inline-block; margin: .12rem .35rem .12rem 0; padding: .14rem .52rem; border: 1px solid #82505d; border-radius: 99px; color: #f4c0c8; }
+.measure-grid, .order-steps { display: grid; gap: .85rem; }
+.measure-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.order-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0; margin: 0; list-style: none; }
+.measure-grid article, .order-steps li, .guide-help { background: #1b1115; border: 1px solid #4c3038; padding: clamp(1.05rem, 3vw, 1.8rem); }
+.guide-layout h3 { font-size: 1.12rem; margin: 0 0 .5rem; }
+.measure-grid p, .order-steps p, .guide-help p { margin: 0; color: #e2cfd3; }
+.order-steps p + a { display: inline-block; margin-top: .85rem; }
+.step-number { display: grid; width: 2.55rem; height: 2.55rem; place-items: center; margin-bottom: 1.1rem; border-radius: 50%; background: #751321; font-weight: 700; }
+.guide-actions, .guide-help { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.5rem; margin-top: 2rem; }
+.guide-help { justify-content: space-between; }
+.guide-help h2 { margin-bottom: .45rem; }
+
+@media (max-width: 720px) {
+    .guide-hero, .order-steps { grid-template-columns: minmax(0, 1fr); }
+    .guide-hero img { aspect-ratio: 16 / 10; height: auto; min-height: 0; }
+}
+
+@media (max-width: 520px) {
+    .measure-grid { grid-template-columns: minmax(0, 1fr); }
+}
