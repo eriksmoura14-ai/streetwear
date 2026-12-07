@@ -211,3 +211,44 @@ Vincular o código do requisito ao commit permite identificar qual funcionalidad
 ## Atividade prática — Aula 05
 
 [Relatório das duas partes](aula-05/README.md) · [Banner da campanha](https://eriksmoura14-ai.github.io/streetwear/aula-05/) · [Landing page](https://eriksmoura14-ai.github.io/streetwear/aula-05/landing.html) · [Importação para WordPress](aula-05/noir-street-wordpress.xml)
+
+
+
+-Análise de Métricas e Administração Web
+Perguntas de Fixação: Parte 1
+
+1. Qual é a diferença entre uma métrica de vaidade e uma métrica acionável?
+
+A métrica de vaidade mostra números que parecem positivos, como visualizações totais, mas não ajudam muito na tomada de decisões. Já a métrica acionável apresenta informações que permitem identificar problemas e melhorar os resultados, como taxa de conversão e taxa de rejeição.
+
+2. Por que aplicar o princípio do menor privilégio na gestão de permissões de um website evita falhas graves de segurança e operação?
+
+Porque cada usuário recebe apenas as permissões necessárias para realizar suas tarefas. Isso evita alterações indevidas, exclusão de conteúdos importantes e possíveis problemas de segurança no site.
+
+3. Descreva as etapas recomendadas de um fluxo de publicação antes de um conteúdo ir ao ar para o público.
+
+Primeiro, o conteúdo deve ser criado como rascunho. Depois, deve passar por uma revisão de ortografia, informações, imagens e links. Em seguida, precisa ser aprovado por um responsável e, por último, pode ser agendado ou publicado.
+
+4. Na auditoria da Etapa 3, qual problema de manutenção ou revisão vocês identificaram (ou evitaram) no projeto do grupo?
+
+Um problema que podemos identificar é a existência de links quebrados e erros de ortografia. Esses problemas podem prejudicar a navegação e a experiência dos visitantes, por isso devem ser corrigidos antes da publicação.
+
+-WordPress
+Perguntas de Fixação: Parte 2
+
+1. Na aba Estatísticas (Stats) do WordPress, qual é a diferença entre Visualizações e Visitantes, e como o dado de Referenciadores ajuda o administrador?
+
+Visualizações representam quantas vezes as páginas foram acessadas, enquanto visitantes representam a quantidade de pessoas que visitaram o site. Os referenciadores mostram de onde os visitantes vieram, ajudando o administrador a identificar quais fontes levam pessoas ao site.
+
+2. No controle de usuários do WordPress, qual é a principal diferença de permissão entre um Editor e um Autor?
+
+O Editor pode criar, editar, publicar e gerenciar conteúdos de outros usuários. Já o Autor pode criar, editar e publicar apenas seus próprios conteúdos.
+
+3. O que é o Slug (URL amigável) de uma página ou post e por que configurá-lo corretamente melhora a experiência do usuário e o SEO?
+
+O Slug é a parte final do endereço de uma página ou publicação. Quando é curto, claro e contém palavras relacionadas ao conteúdo, facilita a compreensão do endereço pelos visitantes e ajuda os mecanismos de busca a identificar o assunto da página.
+
+4. Para que serve a ferramenta Exportar (arquivo XML) no WordPress e como ela garante a portabilidade entre o WordPress.com e o WordPress.org?
+
+A ferramenta Exportar permite salvar conteúdos do site, como páginas, posts, comentários e informações relacionadas, em um arquivo XML. Esse arquivo pode ser importado em outro WordPress, facilitando a transferência e a migração dos conteúdos entre plataformas.
+
