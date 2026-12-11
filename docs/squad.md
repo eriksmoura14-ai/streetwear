@@ -1,6 +1,6 @@
 # Aula 4, parte 2 — Papéis da squad
 
-Erik Emanuel Santos de Moura é o responsável identificado no material do projeto. A tabela descreve o trabalho por papel. A divisão oficial e as duas contribuições individuais de cada integrante dependem da confirmação do grupo.
+Erik Emanuel Santos de Moura é o responsável identificado no material do projeto. A tabela descreve o trabalho por papel. A divisão oficial e as duas contribuições individuais de cada integrante dependem da confirmação do grupo. O histórico registra a [análise de requisitos de AngelMirey](https://github.com/eriksmoura14-ai/streetwear/commit/28c572d71d4ce9562cd4ab6350a6c448df4d34f8) e as [respostas de administração web e WordPress de emmanuellynfc](https://github.com/eriksmoura14-ai/streetwear/commit/4e49e583684f6477c9cc99b3c19347c5cfc3f70a).
 
 | Papel | Responsabilidade | Evidência no projeto |
 | --- | --- | --- |
