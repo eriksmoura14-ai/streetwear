@@ -252,3 +252,18 @@ O Slug é a parte final do endereço de uma página ou publicação. Quando é c
 
 A ferramenta Exportar permite salvar conteúdos do site, como páginas, posts, comentários e informações relacionadas, em um arquivo XML. Esse arquivo pode ser importado em outro WordPress, facilitando a transferência e a migração dos conteúdos entre plataformas.
 
+
+
+## Entrega final — NOIR STREET
+
+- [Mapa de navegação](docs/mapa-navegacao.md)
+- [Casos de uso UML](docs/casos-de-uso.md)
+- [Fluxograma](docs/fluxograma.md)
+- [Escopo, Kanban e riscos](docs/gestao-projeto.md)
+- [Métricas, governança e manutenção](docs/administracao-web.md)
+- [Calendário e taxonomia](docs/gestao-conteudo.md)
+- [Campanha Instagram](docs/marketing-instagram.md)
+- [Roteiro de apresentação](docs/apresentacao.md)
+- [Guia de looks](pages/looks-streetwear.html)
+
+O projeto utiliza GitHub Pages, com catálogo e formulário que encaminham mensagens ao WhatsApp. Não possui processamento de pagamento nem banco de leads próprio. As atividades que exigem painel de um WordPress publicado ou revisão por outros integrantes precisam de execução e confirmação separadas.
