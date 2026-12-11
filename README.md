@@ -40,13 +40,13 @@ Algumas fotos são ilustrativas. Por isso, a descrição se refere ao que aparec
 
 ### Links e celular
 
-A loja tem quatro páginas: [Início](https://eriksmoura14-ai.github.io/streetwear/), [Guia de tamanhos](pages/guia-de-tamanhos.html), [Como pedir](pages/como-pedir.html) e [Sobre a loja](pages/sobre.html). Todas aparecem no menu e no rodapé. No texto da coleção, coloquei links pro guia de tamanhos e pra página de pedidos. Os links externos em nova aba usam `rel="noopener noreferrer"`.
+Na entrega original da Parte 2, a loja tinha quatro páginas: [Início](https://eriksmoura14-ai.github.io/streetwear/), [Guia de tamanhos](pages/guia-de-tamanhos.html), [Como pedir](pages/como-pedir.html) e [Sobre a loja](pages/sobre.html). Todas aparecem no menu e no rodapé. No texto da coleção, coloquei links pro guia de tamanhos e pra página de pedidos. Os links externos em nova aba usam `rel="noopener noreferrer"`.
 
-Testei as quatro páginas no navegador com 320, 390, 768 e 1366 px. O menu e os cartões couberam na tela, sem rolagem horizontal. Também conferi as âncoras, o filtro de tênis e o carrinho.
+Naquela entrega, testei as quatro páginas no navegador com 320, 390, 768 e 1366 px. O menu e os cartões couberam na tela, sem rolagem horizontal. Também conferi as âncoras, o filtro de tênis e o carrinho.
 
 ### SEO técnico e publicação
 
-O [robots.txt](https://eriksmoura14-ai.github.io/streetwear/robots.txt) e o [sitemap.xml](https://eriksmoura14-ai.github.io/streetwear/sitemap.xml) ficam junto do `index.html` no repositório. O sitemap usa os quatro endereços completos e a data da atualização. A loja está no GitHub Pages.
+O [robots.txt](https://eriksmoura14-ai.github.io/streetwear/robots.txt) e o [sitemap.xml](https://eriksmoura14-ai.github.io/streetwear/sitemap.xml) ficam junto do `index.html` no repositório. O sitemap atual lista as páginas públicas da loja e da campanha. A loja está no GitHub Pages.
 
 O `robots.txt` da atividade abre dentro de `/streetwear/`. Para o Google usar suas regras de rastreamento, o arquivo precisa estar na raiz do domínio.
 
@@ -126,6 +126,11 @@ A ferramenta Exportar permite salvar conteúdos do site, como páginas, posts, c
 
 
 ## Entrega final — NOIR STREET
+
+- [Checklist das aulas 01 a 09 e do trabalho final](docs/checklist-entrega.md)
+- [Evidências de testes](docs/testes.md)
+- [Fundamentos web e publicação](docs/fundamentos-web.md)
+- [Equivalentes das atividades WordPress](docs/wordpress.md)
 
 - [Mapa de navegação](docs/mapa-navegacao.md)
 - [Casos de uso UML](docs/casos-de-uso.md)
