@@ -1,6 +1,6 @@
 # WordPress — atividades das aulas 5, 6 e 7
 
-A URL pública confirmada pertence ao GitHub Pages. O repositório contém um arquivo de importação WXR, sem endereço ou configuração de uma instância WordPress vinculada. A evidência disponível não permite confirmar um painel WordPress ativo.
+A URL pública confirmada pertence ao GitHub Pages. O repositório contém um arquivo de importação WXR, sem endereço ou configuração de uma instância WordPress vinculada. Os caminhos `/streetwear/wp-admin/` e `/streetwear/wp-json/` responderam 404. A evidência disponível não permite confirmar um painel WordPress ativo em outro domínio.
 
 | Aula | Requisito | Equivalente da entrega | Depende de um WordPress vinculado |
 | --- | --- | --- | --- |
