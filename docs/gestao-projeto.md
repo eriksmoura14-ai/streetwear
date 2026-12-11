@@ -8,13 +8,16 @@ Responsável de acompanhamento: Erik Emanuel Santos de Moura (nome identificado 
 
 | Entregável | Responsável pelo acompanhamento | Estado | Prazo |
 |---|---|---|---|
-| Home, catálogo e carrinho | Erik | Concluído no código | 15/12 |
-| Guias, e-book e landing | Erik | Concluído no código | 15/12 |
-| SEO básico e imagens | Erik | Concluído no código | 15/12 |
-| Formulário de contato | Erik | Em revisão funcional | 15/12 |
-| Mapa, UML e fluxograma | Erik | Em revisão | 15/12 |
-| Conteúdo e divulgação | Erik | Em execução | 15/12 |
-| Validação cruzada e apresentação | Erik | A fazer | 15/12 |
+| Home, catálogo e carrinho | Erik | Concluído e testado | 15/12 |
+| Guias, e-book, banner e landing | Erik | Concluído e testado | 15/12 |
+| SEO, imagens, controles de teclado e taxonomia | Erik | Concluído e testado | 15/12 |
+| Formulário de contato | Erik | Concluído até encaminhamento ao WhatsApp | 15/12 |
+| Mapa, UML e fluxograma | Erik | Concluído no repositório | 15/12 |
+| Peça, legenda e destino da campanha | Erik | Concluído no repositório | 15/12 |
+| Revisão cruzada com equipe/colegas | Erik, acompanhamento | A fazer | 15/12 |
+| WordPress, painel e exportação | Erik, acompanhamento | Dependente de instância vinculada | A confirmar |
+| Roteiro da apresentação | Erik | Concluído no repositório | 15/12 |
+| Divisão das falas, ensaio e apresentação | Erik, acompanhamento | A fazer | 15/12 |
 
 ## Riscos
 | Risco | Impacto | Prevenção / contingência |
