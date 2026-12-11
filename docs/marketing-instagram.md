@@ -19,3 +19,9 @@ Acesse o guia pelo link na bio e baixe o e-book gratuito.
 #StreetwearFeminino #ModaUrbana #GuiaDeTamanhos
 
 Indicadores: cliques no link e downloads; não confundir curtidas com conversão. Campanha planejada, sem publicação ou resultados alegados.
+
+## Parte 2 — Oficina de publicação
+
+A loja usa a raiz da branch `main` no GitHub Pages. O serviço entrega HTML, CSS, JavaScript e mídia. O navegador interpreta o catálogo e o carrinho, e o formulário prepara a mensagem para o atendimento externo. Uma instalação WordPress acrescentaria administração pelo navegador, armazenamento, execução de PHP e configuração de usuários no servidor.
+
+Na demonstração, abrir a publicação da branch, navegar até o guia e mostrar a entrada da campanha. Usar o destino com UTM da Parte 1 e conferir que o guia entrega a informação prometida e oferece o PDF.
