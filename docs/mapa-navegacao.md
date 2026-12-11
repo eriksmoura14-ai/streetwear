@@ -8,6 +8,9 @@ flowchart TD
  H --> G[Guia de tamanhos]
  H --> O[Como pedir]
  H --> S[Sobre a loja]
+ H --> Lk[Guia de looks]
+ Lk --> G
+ Lk --> O
  P --> B[Blusas]
  P --> K[Calças]
  P --> A[Bandanas]
