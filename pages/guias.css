@@ -99,3 +99,11 @@ footer p { margin: .65rem 0 0; color: #c5afb6; font-size: .875rem; }
 @media (max-width: 640px) {
     .brand-gallery, .order-preview { grid-template-columns: minmax(0, 1fr); }
 }
+
+.guide-copy .guia-taxonomia a {
+    color: #751321;
+}
+
+.guia-assuntos a[aria-current] {
+    font-weight: 700;
+}
