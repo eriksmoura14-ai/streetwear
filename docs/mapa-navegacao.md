@@ -1,0 +1,30 @@
+# Mapa de navegação — NOIR STREET
+
+```mermaid
+flowchart TD
+ H[Início] --> P[Produtos]
+ H --> F[Pagamento]
+ H --> C[Contato]
+ H --> G[Guia de tamanhos]
+ H --> O[Como pedir]
+ H --> S[Sobre a loja]
+ P --> B[Blusas]
+ P --> K[Calças]
+ P --> A[Bandanas]
+ P --> T[Tênis]
+ P --> R[Carrinho]
+ R --> W[WhatsApp]
+ C --> L[Formulário de dúvida]
+ L --> W
+ G --> E[E-book PDF]
+ O --> P
+ G --> H
+ O --> H
+ S --> H
+ M[Banner da campanha] --> D[Landing page]
+ D --> E
+ D --> G
+ D --> H
+```
+
+A home reúne catálogo, pagamento e contato por âncoras. As páginas de guia, pedido e apresentação têm menu de retorno. A campanha possui uma entrada própria em `aula-05/`. O arquivo sitemap.xml é o índice técnico para buscadores; este diagrama representa os caminhos de navegação.
