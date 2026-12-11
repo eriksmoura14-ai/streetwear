@@ -8,7 +8,7 @@
 | Código | Tipo | Critério verificável | Implementação |
 | --- | --- | --- | --- |
 | RF01 | Funcional | Alcançar catálogo, pagamento, contato e guias pelos links da loja | Home, menus e rodapés |
-| RF02 | Funcional | Consultar respostas sobre tamanho, pagamento e entrega | FAQ na página Como pedir, commit [a23f86b](https://github.com/eriksmoura14-ai/streetwear/commit/a23f86b) |
+| RF02 | Funcional | Consultar respostas sobre tamanho, pagamento e entrega | FAQ na página inicial, commit [a23f86b](https://github.com/eriksmoura14-ai/streetwear/commit/a23f86b) |
 | RF03 | Funcional | Seguir um roteiro da escolha da peça até a revisão do pedido | Página Como pedir |
 | RNF01 | Não funcional | Exibir o conteúdo nas larguras 320, 390, 768 e 1366 px sem rolagem horizontal | CSS responsivo |
 | RNF02 | Não funcional | Operar o carrinho por teclado, fechar com Escape e retornar o foco ao botão de abertura | Controles e diálogo na home |
