@@ -606,7 +606,7 @@
             <a href="pages/looks-streetwear.html">Looks</a>
         </nav>
 
-        <button class="cart-button" onclick="toggleCart()">
+        <button class="cart-button" aria-controls="cart" aria-expanded="false" onclick="toggleCart()">
 
             <svg class="icon" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8"
@@ -870,11 +870,11 @@
 
     <div class="overlay" id="overlay" onclick="toggleCart()"></div>
 
-    <aside class="cart-panel" id="cart">
+    <aside class="cart-panel" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" inert>
 
         <div class="cart-header">
 
-            <h2>Meu carrinho</h2>
+            <h2 id="cart-title">Meu carrinho</h2>
 
             <button class="close" onclick="toggleCart()" aria-label="Fechar carrinho">
 
@@ -1193,6 +1193,7 @@
             );
 
             updateCart();
+            cartPanel.querySelector(".remove, .checkout").focus();
 
         }
 
@@ -1263,13 +1264,38 @@
 
         /* ABRIR E FECHAR CARRINHO */
 
+        const cartPanel = document.getElementById("cart");
+        const cartButton = document.querySelector(".cart-button");
+        const cartClose = cartPanel.querySelector(".close");
+        const pageRegions = document.querySelectorAll("body > header, body > main, body > footer");
+
         function toggleCart() {
-
-            document.getElementById("cart").classList.toggle("open");
-
-            document.getElementById("overlay").classList.toggle("show");
-
+            const open = cartPanel.classList.toggle("open");
+            document.getElementById("overlay").classList.toggle("show", open);
+            cartPanel.inert = !open;
+            cartButton.setAttribute("aria-expanded", String(open));
+            pageRegions.forEach(region => { region.inert = open; });
+            document.body.classList.toggle("cart-active", open);
+            (open ? cartClose : cartButton).focus();
         }
+
+        cartPanel.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                event.preventDefault();
+                toggleCart();
+            }
+
+            if (event.key === "Tab") {
+                const last = cartPanel.querySelector(".checkout");
+                if (event.shiftKey && document.activeElement === cartClose) {
+                    event.preventDefault();
+                    last.focus();
+                } else if (!event.shiftKey && document.activeElement === last) {
+                    event.preventDefault();
+                    cartClose.focus();
+                }
+            }
+        });
 
         /* FINALIZAR PEDIDO */
 
