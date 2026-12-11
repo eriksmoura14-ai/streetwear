@@ -102,7 +102,7 @@ Primeiro, o conteúdo deve ser criado como rascunho. Depois, deve passar por uma
 
 4. Na auditoria da Etapa 3, qual problema de manutenção ou revisão vocês identificaram (ou evitaram) no projeto do grupo?
 
-Um problema que podemos identificar é a existência de links quebrados e erros de ortografia. Esses problemas podem prejudicar a navegação e a experiência dos visitantes, por isso devem ser corrigidos antes da publicação.
+Na auditoria anterior, links quebrados e erros de ortografia foram apontados como riscos. Na auditoria atual, o Chromium registrou uma falha concreta ao carregar a fonte externa. A correção foi servir a própria Outfit junto com o site.
 
 -WordPress
 Perguntas de Fixação: Parte 2

@@ -17,11 +17,13 @@ Administrador: gerencia repositório, publicação e acessos. Editor: revisa e a
 Rascunho → revisão de texto, links e mídia → aprovação → commit → publicação → conferência da versão pública.
 
 ## Manutenção
-- [ ] Verificar links internos, âncoras e download.
-- [ ] Testar formulário válido e inválido, sem enviar dados pessoais de teste a terceiros.
-- [ ] Verificar larguras 320, 390, 768 e 1366 px.
-- [ ] Revisar descrições, preços e tamanhos.
-- [ ] Conferir alt, carregamento das imagens e títulos.
-- [ ] Confirmar backup Git e status do GitHub Pages.
+- [x] Links internos, âncoras e downloads conferidos.
+- [x] Formulário válido e inválido verificado com o destino interceptado.
+- [x] Oito páginas conferidas a 320, 390, 768 e 1366 px.
+- [x] Descrições, numeração e cálculo de totais conferidos no site. Estoque real e valores comerciais atuais dependem do atendimento.
+- [x] Alt, carregamento das imagens e títulos conferidos.
+- [x] Histórico da main preservado no GitHub. A publicação é registrada nas [evidências](testes.md).
 
 O XML existente em aula-05 é um arquivo de importação, não comprovação de backup exportado de um WordPress ativo. Configurações, usuários, métricas e moderação de um WordPress real precisam ser realizados no painel correspondente.
+
+Na auditoria atual, a fonte externa gerava erro de carregamento no Chromium. O site passou a servir a própria Outfit no GitHub Pages, com a licença do projeto da fonte.
