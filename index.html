@@ -802,6 +802,27 @@
                         Enviar e-mail
                     </a>
                 </div>
+                <form id="lead-form" style="display:grid;gap:12px;margin:24px 0" aria-label="Enviar dúvida à NOIR STREET">
+                    <h3>Envie sua dúvida</h3>
+                    <label for="lead-name">Nome</label><input id="lead-name" name="nome" required minlength="2" maxlength="100" autocomplete="name" style="padding:12px;color:#111;background:#fff;border:1px solid #777;border-radius:6px;width:100%">
+                    <label for="lead-email">E-mail</label><input id="lead-email" name="email" type="email" required maxlength="200" autocomplete="email" style="padding:12px;color:#111;background:#fff;border:1px solid #777;border-radius:6px;width:100%">
+                    <label for="lead-interest">Interesse</label><select id="lead-interest" name="interesse" required style="padding:12px;color:#111;background:#fff;border:1px solid #777;border-radius:6px;width:100%"><option value="">Selecione</option><option>Tamanhos</option><option>Produtos</option><option>Pagamento e entrega</option><option>Outros</option></select>
+                    <label for="lead-message">Mensagem</label><textarea id="lead-message" name="mensagem" required minlength="5" maxlength="1000" rows="4" style="padding:12px;color:#111;background:#fff;border:1px solid #777;border-radius:6px;width:100%"></textarea>
+                    <p>Os dados serão incluídos em uma mensagem no WhatsApp. O envio só ocorre quando você confirmar na conversa.</p>
+                    <button class="btn" type="submit">Preparar mensagem no WhatsApp</button>
+                    <p id="lead-status" role="status" aria-live="polite"></p>
+                </form>
+                <script>
+                document.getElementById('lead-form').addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    if (!this.reportValidity()) return;
+                    const data = new FormData(this);
+                    const msg = ['Olá, NOIR STREET!', 'Nome: '+data.get('nome').trim(), 'E-mail: '+data.get('email'), 'Interesse: '+data.get('interesse'), 'Mensagem: '+data.get('mensagem').trim()].join('\n');
+                    if(data.get('nome').trim().length < 2 || data.get('mensagem').trim().length < 5) {document.getElementById('lead-status').textContent='Preencha nome e mensagem válidos.';return;}
+                    document.getElementById('lead-status').textContent='Mensagem preparada. Confirme o envio no WhatsApp.';
+                    window.location.href = 'https://wa.me/5534999789011?text='+encodeURIComponent(msg);
+                });
+                </script>
                 <div class="contact-help">
                     <a href="pages/guia-de-tamanhos.html">Guia de tamanhos</a>
                     <a href="pages/como-pedir.html">Como pedir</a>
