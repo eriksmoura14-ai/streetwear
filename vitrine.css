@@ -125,3 +125,73 @@ body.cart-active {
     html { scroll-behavior: auto; }
     .cart-panel { transition: none; }
 }
+
+
+/* NOIR DARK STREETWEAR — revisão visual */
+:root {
+    --preto: #050609;
+    --vinho: #102b78;
+    --vermelho: #2864ff;
+    --branco: #f5f6fa;
+    --cinza: #aab0bf;
+}
+body { background: #050609; color: #f5f6fa; }
+header { background: rgba(4,5,9,.96); border-bottom: 1px solid #1d2b4d; }
+.logo span, nav a:hover, .tag, .category { color: #4b7cff !important; }
+.cart-button { border-color: #2864ff; }
+.hero {
+    min-height: min(760px, 78vw);
+    background:
+      linear-gradient(90deg, rgba(3,5,12,.97) 0%, rgba(3,5,12,.82) 43%, rgba(3,5,12,.12) 100%),
+      url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=90") center 35%/cover !important;
+}
+.hero h1 { font-family: "Outfit", sans-serif; font-weight: 800; letter-spacing: -.055em; }
+.hero h1 span { color: #4b7cff; }
+.btn { background: #245bff; }
+.btn:hover { background: #153aab; }
+.collection-intro { background: #090d18; color: #f5f6fa; border: 1px solid #1c2b50; }
+.collection-copy h2 { font-family: "Outfit", sans-serif; font-weight: 800; letter-spacing: -.045em; }
+.collection-copy a, .payment-next { color: #6e94ff; }
+.collection-intro img { filter: saturate(.72) contrast(1.08); }
+.collection-controls { border-color: #1d2b4d; }
+.collection-controls #productCount, .catalog-note { color: #9eabc9; }
+.collection-controls button { color: #e9edfa; border-color: #35415b; }
+.collection-controls button.active, .collection-controls button:hover { background: #245bff; border-color: #245bff; }
+.products .product { background: #0c101a; border: 1px solid #202b43; }
+.products .product:hover { border-color: #416dff; box-shadow: 0 18px 38px rgba(0,0,0,.28); }
+.products .product img { height: 330px; object-fit: cover; background: #101521; }
+.products .category { color: #7296ff !important; }
+.products .price { color: #f5f6fa; }
+.products .product select { background: #111827; border-color: #35415b; color: #f5f6fa; }
+.products .add { border-color: #3265ff; color: #f5f6fa; }
+.products .add:hover { background: #245bff; }
+.banner {
+    background:
+      linear-gradient(90deg, rgba(3,5,12,.92), rgba(5,12,34,.7)),
+      url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=88") center 42%/cover !important;
+}
+.banner h2 { font-family: "Outfit", sans-serif; font-weight: 800; letter-spacing: -.04em; }
+.payment { background: #080c16; color: #f5f6fa; }
+.payment-heading p { color: #aab4ca; }
+.payment .payment-card { background: #101725; border: 1px solid #253657; border-bottom: 2px solid #3265ff; }
+.payment .payment-card p { color: #b7c0d3; }
+.payment .payment-icon { color: #7296ff; background: #18233b; }
+.contact { background: #050609; }
+.contact-editorial { background: #0c111d; border-color: #263b75; }
+.contact .contact-links a { background: #245bff; }
+.contact .contact-links a[href^="mailto:"] { outline-color: #416dff; }
+.contact-help { border-color: #263b75; }
+.remove { color: #7c9cff; }
+.cart-panel { background: #0d1320; }
+.checkout { background: #245bff; }
+.overlay { background: rgba(0,0,0,.72); }
+footer { background: #030407; border-top: 1px solid #1d2b4d; }
+@media(max-width:700px) {
+  .hero { min-height: 570px; background-position: 58% center !important; }
+  .hero-content { max-width: 92%; }
+  .products .product img { height: 220px; }
+  .collection-copy { padding: 1.5rem; }
+}
+@media(max-width:420px) {
+  .products .product img { height: 180px; }
+}
